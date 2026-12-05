@@ -13,9 +13,9 @@
 ## 👨‍💻 Profile Overview
 
 ```yaml
-name      : Tushar Masane
-role      : HPC-AI Fellow (C-DAC India)
-interests : [HPC clusters, Linux distributions, system internals, AI]
+Tushar Masane
+HPC-AI Fellow (C-DAC India)
+HPC clusters, Linux distributions, system internals, AI
 ```
 
 > Coder who loves experimenting with Linux distributions and exploring system features.
