@@ -14,7 +14,7 @@
 
 ```yaml
 name      : Tushar Masane
-role      : HPC - AI (C-DAC India)
+role      : HPC-AI Fellow (C-DAC India)
 interests : [HPC clusters, Linux distributions, system internals, AI]
 ```
 
