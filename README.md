@@ -13,7 +13,7 @@
 ## 👨‍💻 Profile Overview
 
 ```yaml
-Tushar Masane
+Tushar Masane.
 HPC-AI Fellow (C-DAC India)
 HPC clusters, Linux distributions, system internals, AI
 ```
