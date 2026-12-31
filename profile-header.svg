@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="342" viewBox="0 0 1080 342" role="img">
+<title>Tushar Masane — HPC, AI and Linux systems</title>
+<style>
+text{font-family:ui-monospace,Consolas,monospace;fill:#eee}
+.dim{fill:#aaa}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1080" height="342" fill="#000"/>
+<style>
+@keyframes breathe{0%,100%{opacity:.28}50%{opacity:.95}}
+@keyframes orbit{to{stroke-dashoffset:-1100}}
+@keyframes blink{50%{opacity:0}}
+.cursor{animation:blink 1.25s steps(1) infinite}
+.name{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:72px;letter-spacing:-4px;fill:white}
+</style>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#333"/></pattern></defs>
+<rect x="612" y="12" width="450" height="320" fill="url(#dots)"/>
+<g stroke="#888" fill="none"><path d="M620 37h14m-7-7v14M620 305h14m-7-7v14M1030 37h14m-7-7v14M1030 305h14m-7-7v14"/></g>
+<text x="52" y="75" font-size="18" class="dim" letter-spacing="2">~/tushar $ whoami</text>
+<rect x="275" y="57" width="10" height="20" fill="#eee" class="cursor"/>
+<text x="48" y="167" class="name">Tushar Masane</text>
+<text x="53" y="219" font-size="24">HPC  /  AI  /  Linux Systems</text>
+<path d="M54 273h38" stroke="#aaa"/>
+<text x="109" y="279" font-size="17" letter-spacing="2" class="dim">PUNE, INDIA</text>
+<g fill="none" stroke="#fff"><ellipse cx="928.0" cy="171.0" rx="74" ry="42" transform="rotate(28.0 928.0 171.0)" opacity=".55" style="animation:breathe 6s 0.000s infinite ease-in-out"/>
+<ellipse cx="927.5" cy="180.9" rx="74" ry="42" transform="rotate(33.6 927.5 180.9)" opacity=".55" style="animation:breathe 6s -0.094s infinite ease-in-out"/>
+<ellipse cx="926.2" cy="190.5" rx="74" ry="42" transform="rotate(39.1 926.2 190.5)" opacity=".55" style="animation:breathe 6s -0.188s infinite ease-in-out"/>
+<ellipse cx="923.9" cy="199.3" rx="74" ry="42" transform="rotate(44.5 923.9 199.3)" opacity=".55" style="animation:breathe 6s -0.281s infinite ease-in-out"/>
+<ellipse cx="920.7" cy="207.1" rx="74" ry="42" transform="rotate(49.8 920.7 207.1)" opacity=".55" style="animation:breathe 6s -0.375s infinite ease-in-out"/>
+<ellipse cx="916.7" cy="213.4" rx="74" ry="42" transform="rotate(54.9 916.7 213.4)" opacity=".55" style="animation:breathe 6s -0.469s infinite ease-in-out"/>
+<ellipse cx="911.8" cy="218.1" rx="74" ry="42" transform="rotate(59.7 911.8 218.1)" opacity=".55" style="animation:breathe 6s -0.562s infinite ease-in-out"/>
+<ellipse cx="906.2" cy="221.0" rx="74" ry="42" transform="rotate(64.2 906.2 221.0)" opacity=".55" style="animation:breathe 6s -0.656s infinite ease-in-out"/>
+<ellipse cx="899.9" cy="222.0" rx="74" ry="42" transform="rotate(68.3 899.9 222.0)" opacity=".55" style="animation:breathe 6s -0.750s infinite ease-in-out"/>
+<ellipse cx="892.9" cy="221.0" rx="74" ry="42" transform="rotate(72.1 892.9 221.0)" opacity=".55" style="animation:breathe 6s -0.844s infinite ease-in-out"/>
+<ellipse cx="885.3" cy="218.1" rx="74" ry="42" transform="rotate(75.4 885.3 218.1)" opacity=".55" style="animation:breathe 6s -0.938s infinite ease-in-out"/>
+<ellipse cx="877.3" cy="213.4" rx="74" ry="42" transform="rotate(78.3 877.3 213.4)" opacity=".55" style="animation:breathe 6s -1.031s infinite ease-in-out"/>
+<ellipse cx="868.7" cy="207.1" rx="74" ry="42" transform="rotate(80.7 868.7 207.1)" opacity=".55" style="animation:breathe 6s -1.125s infinite ease-in-out"/>
+<ellipse cx="859.9" cy="199.3" rx="74" ry="42" transform="rotate(82.5 859.9 199.3)" opacity=".55" style="animation:breathe 6s -1.219s infinite ease-in-out"/>
+<ellipse cx="850.7" cy="190.5" rx="74" ry="42" transform="rotate(83.9 850.7 190.5)" opacity=".55" style="animation:breathe 6s -1.312s infinite ease-in-out"/>
+<ellipse cx="841.4" cy="180.9" rx="74" ry="42" transform="rotate(84.7 841.4 180.9)" opacity=".55" style="animation:breathe 6s -1.406s infinite ease-in-out"/>
+<ellipse cx="832.0" cy="171.0" rx="74" ry="42" transform="rotate(85.0 832.0 171.0)" opacity=".55" style="animation:breathe 6s -1.500s infinite ease-in-out"/>
+<ellipse cx="822.6" cy="161.1" rx="74" ry="42" transform="rotate(84.7 822.6 161.1)" opacity=".55" style="animation:breathe 6s -1.594s infinite ease-in-out"/>
+<ellipse cx="813.3" cy="151.5" rx="74" ry="42" transform="rotate(83.9 813.3 151.5)" opacity=".55" style="animation:breathe 6s -1.688s infinite ease-in-out"/>
+<ellipse cx="804.1" cy="142.7" rx="74" ry="42" transform="rotate(82.5 804.1 142.7)" opacity=".55" style="animation:breathe 6s -1.781s infinite ease-in-out"/>
+<ellipse cx="795.3" cy="134.9" rx="74" ry="42" transform="rotate(80.7 795.3 134.9)" opacity=".55" style="animation:breathe 6s -1.875s infinite ease-in-out"/>
+<ellipse cx="786.7" cy="128.6" rx="74" ry="42" transform="rotate(78.3 786.7 128.6)" opacity=".55" style="animation:breathe 6s -1.969s infinite ease-in-out"/>
+<ellipse cx="778.7" cy="123.9" rx="74" ry="42" transform="rotate(75.4 778.7 123.9)" opacity=".55" style="animation:breathe 6s -2.062s infinite ease-in-out"/>
+<ellipse cx="771.1" cy="121.0" rx="74" ry="42" transform="rotate(72.1 771.1 121.0)" opacity=".55" style="animation:breathe 6s -2.156s infinite ease-in-out"/>
+<ellipse cx="764.1" cy="120.0" rx="74" ry="42" transform="rotate(68.3 764.1 120.0)" opacity=".55" style="animation:breathe 6s -2.250s infinite ease-in-out"/>
+<ellipse cx="757.8" cy="121.0" rx="74" ry="42" transform="rotate(64.2 757.8 121.0)" opacity=".55" style="animation:breathe 6s -2.344s infinite ease-in-out"/>
+<ellipse cx="752.2" cy="123.9" rx="74" ry="42" transform="rotate(59.7 752.2 123.9)" opacity=".55" style="animation:breathe 6s -2.438s infinite ease-in-out"/>
+<ellipse cx="747.3" cy="128.6" rx="74" ry="42" transform="rotate(54.9 747.3 128.6)" opacity=".55" style="animation:breathe 6s -2.531s infinite ease-in-out"/>
+<ellipse cx="743.3" cy="134.9" rx="74" ry="42" transform="rotate(49.8 743.3 134.9)" opacity=".55" style="animation:breathe 6s -2.625s infinite ease-in-out"/>
+<ellipse cx="740.1" cy="142.7" rx="74" ry="42" transform="rotate(44.5 740.1 142.7)" opacity=".55" style="animation:breathe 6s -2.719s infinite ease-in-out"/>
+<ellipse cx="737.8" cy="151.5" rx="74" ry="42" transform="rotate(39.1 737.8 151.5)" opacity=".55" style="animation:breathe 6s -2.812s infinite ease-in-out"/>
+<ellipse cx="736.5" cy="161.1" rx="74" ry="42" transform="rotate(33.6 736.5 161.1)" opacity=".55" style="animation:breathe 6s -2.906s infinite ease-in-out"/>
+<ellipse cx="736.0" cy="171.0" rx="74" ry="42" transform="rotate(28.0 736.0 171.0)" opacity=".55" style="animation:breathe 6s -3.000s infinite ease-in-out"/>
+<ellipse cx="736.5" cy="180.9" rx="74" ry="42" transform="rotate(22.4 736.5 180.9)" opacity=".55" style="animation:breathe 6s -3.094s infinite ease-in-out"/>
+<ellipse cx="737.8" cy="190.5" rx="74" ry="42" transform="rotate(16.9 737.8 190.5)" opacity=".55" style="animation:breathe 6s -3.188s infinite ease-in-out"/>
+<ellipse cx="740.1" cy="199.3" rx="74" ry="42" transform="rotate(11.5 740.1 199.3)" opacity=".55" style="animation:breathe 6s -3.281s infinite ease-in-out"/>
+<ellipse cx="743.3" cy="207.1" rx="74" ry="42" transform="rotate(6.2 743.3 207.1)" opacity=".55" style="animation:breathe 6s -3.375s infinite ease-in-out"/>
+<ellipse cx="747.3" cy="213.4" rx="74" ry="42" transform="rotate(1.1 747.3 213.4)" opacity=".55" style="animation:breathe 6s -3.469s infinite ease-in-out"/>
+<ellipse cx="752.2" cy="218.1" rx="74" ry="42" transform="rotate(-3.7 752.2 218.1)" opacity=".55" style="animation:breathe 6s -3.562s infinite ease-in-out"/>
+<ellipse cx="757.8" cy="221.0" rx="74" ry="42" transform="rotate(-8.2 757.8 221.0)" opacity=".55" style="animation:breathe 6s -3.656s infinite ease-in-out"/>
+<ellipse cx="764.1" cy="222.0" rx="74" ry="42" transform="rotate(-12.3 764.1 222.0)" opacity=".55" style="animation:breathe 6s -3.750s infinite ease-in-out"/>
+<ellipse cx="771.1" cy="221.0" rx="74" ry="42" transform="rotate(-16.1 771.1 221.0)" opacity=".55" style="animation:breathe 6s -3.844s infinite ease-in-out"/>
+<ellipse cx="778.7" cy="218.1" rx="74" ry="42" transform="rotate(-19.4 778.7 218.1)" opacity=".55" style="animation:breathe 6s -3.938s infinite ease-in-out"/>
+<ellipse cx="786.7" cy="213.4" rx="74" ry="42" transform="rotate(-22.3 786.7 213.4)" opacity=".55" style="animation:breathe 6s -4.031s infinite ease-in-out"/>
+<ellipse cx="795.3" cy="207.1" rx="74" ry="42" transform="rotate(-24.7 795.3 207.1)" opacity=".55" style="animation:breathe 6s -4.125s infinite ease-in-out"/>
+<ellipse cx="804.1" cy="199.3" rx="74" ry="42" transform="rotate(-26.5 804.1 199.3)" opacity=".55" style="animation:breathe 6s -4.219s infinite ease-in-out"/>
+<ellipse cx="813.3" cy="190.5" rx="74" ry="42" transform="rotate(-27.9 813.3 190.5)" opacity=".55" style="animation:breathe 6s -4.312s infinite ease-in-out"/>
+<ellipse cx="822.6" cy="180.9" rx="74" ry="42" transform="rotate(-28.7 822.6 180.9)" opacity=".55" style="animation:breathe 6s -4.406s infinite ease-in-out"/>
+<ellipse cx="832.0" cy="171.0" rx="74" ry="42" transform="rotate(-29.0 832.0 171.0)" opacity=".55" style="animation:breathe 6s -4.500s infinite ease-in-out"/>
+<ellipse cx="841.4" cy="161.1" rx="74" ry="42" transform="rotate(-28.7 841.4 161.1)" opacity=".55" style="animation:breathe 6s -4.594s infinite ease-in-out"/>
+<ellipse cx="850.7" cy="151.5" rx="74" ry="42" transform="rotate(-27.9 850.7 151.5)" opacity=".55" style="animation:breathe 6s -4.688s infinite ease-in-out"/>
+<ellipse cx="859.9" cy="142.7" rx="74" ry="42" transform="rotate(-26.5 859.9 142.7)" opacity=".55" style="animation:breathe 6s -4.781s infinite ease-in-out"/>
+<ellipse cx="868.7" cy="134.9" rx="74" ry="42" transform="rotate(-24.7 868.7 134.9)" opacity=".55" style="animation:breathe 6s -4.875s infinite ease-in-out"/>
+<ellipse cx="877.3" cy="128.6" rx="74" ry="42" transform="rotate(-22.3 877.3 128.6)" opacity=".55" style="animation:breathe 6s -4.969s infinite ease-in-out"/>
+<ellipse cx="885.3" cy="123.9" rx="74" ry="42" transform="rotate(-19.4 885.3 123.9)" opacity=".55" style="animation:breathe 6s -5.062s infinite ease-in-out"/>
+<ellipse cx="892.9" cy="121.0" rx="74" ry="42" transform="rotate(-16.1 892.9 121.0)" opacity=".55" style="animation:breathe 6s -5.156s infinite ease-in-out"/>
+<ellipse cx="899.9" cy="120.0" rx="74" ry="42" transform="rotate(-12.3 899.9 120.0)" opacity=".55" style="animation:breathe 6s -5.250s infinite ease-in-out"/>
+<ellipse cx="906.2" cy="121.0" rx="74" ry="42" transform="rotate(-8.2 906.2 121.0)" opacity=".55" style="animation:breathe 6s -5.344s infinite ease-in-out"/>
+<ellipse cx="911.8" cy="123.9" rx="74" ry="42" transform="rotate(-3.7 911.8 123.9)" opacity=".55" style="animation:breathe 6s -5.438s infinite ease-in-out"/>
+<ellipse cx="916.7" cy="128.6" rx="74" ry="42" transform="rotate(1.1 916.7 128.6)" opacity=".55" style="animation:breathe 6s -5.531s infinite ease-in-out"/>
+<ellipse cx="920.7" cy="134.9" rx="74" ry="42" transform="rotate(6.2 920.7 134.9)" opacity=".55" style="animation:breathe 6s -5.625s infinite ease-in-out"/>
+<ellipse cx="923.9" cy="142.7" rx="74" ry="42" transform="rotate(11.5 923.9 142.7)" opacity=".55" style="animation:breathe 6s -5.719s infinite ease-in-out"/>
+<ellipse cx="926.2" cy="151.5" rx="74" ry="42" transform="rotate(16.9 926.2 151.5)" opacity=".55" style="animation:breathe 6s -5.812s infinite ease-in-out"/>
+<ellipse cx="927.5" cy="161.1" rx="74" ry="42" transform="rotate(22.4 927.5 161.1)" opacity=".55" style="animation:breathe 6s -5.906s infinite ease-in-out"/>
+<ellipse cx="832" cy="171" rx="199" ry="106" transform="rotate(-23 832 171)" stroke-dasharray="3 7" stroke-opacity=".35"/>
+<ellipse cx="832" cy="171" rx="199" ry="106" transform="rotate(-23 832 171)" pathLength="1100" stroke-dasharray="32 1068" stroke-width="2.5" style="animation:orbit 9s linear infinite"/>
+</g></svg>
