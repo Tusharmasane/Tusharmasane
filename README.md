@@ -1,26 +1,42 @@
-<div align="center">
-  <img src="./profile-header.svg" width="100%" alt="Tushar Masane — High-performance computing, AI and Linux systems. Pune, India." />
-  <br><br>
-  <a href="https://tusharmasane.github.io/Portfolio/"><strong>Portfolio ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/tushar-masane/">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:tushar.masane2001@gmail.com">Email</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/Tusharmasane?tab=repositories">Repositories</a>
-</div>
+<img src="./compute-banner.svg" width="100%" alt="Tushar Masane — HPC, AI and Linux Systems. Pune, India." />
 
-## About me
+<p align="center">
+<a href="https://tusharmasane.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-55eaff?style=for-the-badge" alt="Portfolio"/></a>
+<a href="#activity"><img src="https://img.shields.io/badge/Contributions-152a34?style=for-the-badge" alt="Contributions"/></a>
+<a href="https://www.linkedin.com/in/tushar-masane/"><img src="https://img.shields.io/badge/LinkedIn-1676aa?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://tusharmasane.github.io/Portfolio/#prompt"><img src="https://img.shields.io/badge/Terminal_CLI-60f0bc?style=for-the-badge" alt="Terminal CLI"/></a>
+</p>
 
-I’m Tushar, an HPC-AI fellow at C-DAC India. I like taking a parallel program from a single Linux machine to a cluster and figuring out where the time goes. My projects cover Slurm scheduling, MPI communication, and monitoring across local and cloud systems.
+## `$ whoami`
 
-I’ve had hands-on practice with **PARAM Rudra** at C-DAC Pune and C-DAC Delhi. I’m based in Pune and looking for entry-level roles in HPC-AI and Linux systems engineering.
+I’m **Tushar Masane**, an MCA graduate trained in HPC and AI at C-DAC ACTS, Pune. I build Linux clusters and write parallel programs to run on them. My latest work connects cloud and local machines so operators can spot failures, automate routine fixes, and review riskier repairs.
 
-## Interactive terminal
+I’m looking for entry-level roles in **HPC-AI and Linux systems engineering**. [Email me](mailto:tushar.masane2001@gmail.com) or [view my resume](https://tusharmasane.github.io/Portfolio/resume.pdf).
 
-<img src="./slurm.svg" width="100%" alt="Simulated Slurm job. A heat diffusion job moves from queued to running on two compute nodes, then completes." />
+## `$ ls projects/`
 
-Expand a command to see its simulated output, or [open the portfolio terminal](https://tusharmasane.github.io/Portfolio/) to type commands.
+<p align="center">
+<a href="https://github.com/Tusharmasane/3-Node-Virtualized-HPC-Slurm-Cluster"><img width="49%" src="./tile-slurm.svg" alt="3-Node Slurm Cluster — Schedule jobs across two Linux workers. VMware   /   NFS   /   MUNGE"/></a>
+<a href="https://github.com/Tusharmasane/3D_Heat_Diffusion_Solver"><img width="49%" src="./tile-heat.svg" alt="3D Heat Diffusion — Exchange grid boundaries between MPI ranks. C++17   /   OpenMPI   /   Slurm"/></a>
+</p>
+
+<p align="center">
+<a href="https://tusharmasane.github.io/Portfolio/#projects"><img width="49%" src="./tile-hybrid.svg" alt="Hybrid Monitoring — Monitor cloud and local nodes. Automate repairs. Prometheus   /   Grafana   /   Ansible"/></a>
+<a href="https://github.com/Tusharmasane/Smart_Waste_Management_System"><img width="49%" src="./tile-waste.svg" alt="Smart Waste Management — Forecast fill levels for 50 simulated bins. Python   /   Flask   /   scikit-learn"/></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Tusharmasane/Order_Karo_App"><img width="49%" src="./tile-order.svg" alt="OrderKaro — Browse menus and place food orders. Flutter   /   Dart   /   Android"/></a>
+<a href="https://github.com/Tusharmasane/ShopCentral---A-Business-Management-System"><img width="49%" src="./tile-shop.svg" alt="ShopCentral — Track inventory and generate GST invoices. PHP   /   MySQL   /   Dompdf"/></a>
+</p>
+
+<p align="center"><a href="https://github.com/Tusharmasane?tab=repositories">Browse all repositories ↗</a></p>
+
+## `$ sinfo`
+
+<img src="./slurm-lab.svg" width="100%" alt="My VMware lab runs a Slurm controller and two compute nodes with NFS and MUNGE." />
+
+Expand a command for simulated output, or [type commands in my portfolio terminal](https://tusharmasane.github.io/Portfolio/#prompt).
 
 <details>
 <summary><code>$ whoami</code></summary>
@@ -79,18 +95,7 @@ The [heat diffusion solver](https://github.com/Tusharmasane/3D_Heat_Diffusion_So
 
 </details>
 
-## Selected projects
-
-| Project | What I worked on |
-| :--- | :--- |
-| [**3-Node HPC Slurm Cluster**](https://github.com/Tusharmasane/3-Node-Virtualized-HPC-Slurm-Cluster) | Configured three Ubuntu VMs with Slurm scheduling, MUNGE authentication, and shared NFS storage. |
-| [**3D Heat Diffusion Solver**](https://github.com/Tusharmasane/3D_Heat_Diffusion_Solver) | Implemented a parallel finite-difference solver in C++17 with OpenMPI and Slurm. |
-| [**Hybrid Cluster Monitoring**](https://tusharmasane.github.io/Portfolio/#projects) | Worked with a team to monitor local and cloud nodes, automate routine repairs, and require approval for higher-risk changes. |
-| [**Smart Waste Management**](https://github.com/Tusharmasane/Smart_Waste_Management_System) | Built a Flask dashboard to map 50 simulated bins across five Nagpur zones, flag overflows, and forecast fill levels. |
-| [**OrderKaro**](https://github.com/Tusharmasane/Order_Karo_App) | Built a Flutter food ordering app with phone login, menu filters, a cart, and checkout. |
-| [**ShopCentral**](https://github.com/Tusharmasane/ShopCentral---A-Business-Management-System) | Built a PHP and MySQL app for tracking sales, managing inventory, and printing GST invoices. |
-
-## Tools I use
+## `$ module avail`
 
 | Area | Technologies |
 | :--- | :--- |
@@ -101,11 +106,21 @@ The [heat diffusion solver](https://github.com/Tusharmasane/3D_Heat_Diffusion_So
 | AI & data | OpenVINO · scikit-learn · NumPy · pandas · PostgreSQL · MySQL · Power BI · Tableau |
 | Applications | Flask · FastAPI · SQLite · Flutter · Dart · Git |
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
+## `$ cat training.log`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tusharmasane&amp;bg_color=000000&amp;color=cccccc&amp;line=ffffff&amp;point=aaaaaa&amp;area=true&amp;area_color=444444&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Recent GitHub contributions" />
+<p align="center">
+<a href="https://tusharmasane.github.io/Portfolio/#experience"><img width="49%" src="./tile-cdac.svg" alt="C-DAC ACTS, Pune — High-performance computing and AI training. Linux   /   Parallel computing   /   AI"/></a>
+<a href="https://tusharmasane.github.io/Portfolio/#experience"><img width="49%" src="./tile-rudra.svg" alt="PARAM Rudra — Supercomputing practice at two C-DAC sites. C-DAC Delhi   /   C-DAC Pune"/></a>
+</p>
 
-[View my contribution history](https://github.com/Tusharmasane?tab=overview) · [Browse my public repositories](https://github.com/Tusharmasane?tab=repositories)
+## Activity
 
-</details>
+<img src="https://komarev.com/ghpvc/?username=Tusharmasane&amp;label=Profile%20views&amp;color=0b6470&amp;style=flat-square" alt="Profile view counter"/>
+
+<a href="https://github.com/Tusharmasane?tab=overview"><img src="./activity-3d.svg" width="100%" alt="GitHub contributions, commits, pull requests, longest streak, followers, stars, and primary languages"/></a>
+
+[Daily dashboard](https://github.com/Tusharmasane/Tusharmasane/actions/workflows/profile-metrics.yml) · Taller columns show more contributions. Streaks cover the displayed period. Stars and language counts cover public repositories I own, excluding forks.
+
+<img src="https://raw.githubusercontent.com/Tusharmasane/Tusharmasane/output/github-snake-dark.svg" width="100%" alt="Animated snake crossing my contribution graph" />
+
+<p align="center"><a href="https://tusharmasane.github.io/Portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/tushar-masane/">LinkedIn</a> · <a href="mailto:tushar.masane2001@gmail.com">Email</a></p>

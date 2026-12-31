@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320">
+<title>Three-node Slurm lab: job submission, scheduling and shared storage</title>
+<defs>
+<linearGradient id="ice"><stop stop-color="#17bffa"/><stop offset="1" stop-color="#56ffc1"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#06303b"/><stop offset="1" stop-color="#020608"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#16333d"/></pattern>
+</defs>
+<style>
+text{font-family:ui-monospace,Consolas,monospace}
+.t{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+@keyframes flow{to{stroke-dashoffset:-120}}
+@keyframes pulse{50%{opacity:.32}}
+.wire{stroke-dasharray:6 14;animation:flow 4s linear infinite}
+.led{animation:pulse 2.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1078" height="318" rx="18" fill="#020608" stroke="#18303b" stroke-width="2"/><rect x="14" y="14" width="1052" height="292" fill="url(#grid)"/><text x="38" y="46" font-size="18" fill="#55eaff" class="" text-anchor="start">01   /   SLURM LAB</text><text x="1040" y="46" font-size="17" fill="#afc4ce" class="" text-anchor="end">3 VMs   ·   Ubuntu   ·   VMware</text><path d="M55 168H274" fill="none" stroke="#16404b" stroke-width="3"/><path class="wire" d="M55 168H274" fill="none" stroke="#55eaff" stroke-width="2"/><path d="M490 168H590V113H732" fill="none" stroke="#16404b" stroke-width="3"/><path class="wire" d="M490 168H590V113H732" fill="none" stroke="#55eaff" stroke-width="2"/><path d="M590 168V236H732" fill="none" stroke="#16404b" stroke-width="3"/><path class="wire" d="M590 168V236H732" fill="none" stroke="#55eaff" stroke-width="2"/><text x="51" y="146" font-size="23" fill="#60f0bc" class="" text-anchor="start">$ sbatch</text><text x="52" y="204" font-size="17" fill="#afc4ce" class="" text-anchor="start">Submit job</text><g transform="translate(272 113)"><rect width="246" height="102" rx="12" fill="#07141c" stroke="#24586e"/><circle cx="217" cy="27" r="5" fill="#60f0bc" class="led"/><text x="20" y="40" font-size="24" fill="#f5fbff" class="t" text-anchor="start">Head node</text><text x="20" y="76" font-size="18" fill="#afc4ce" class="" text-anchor="start">Slurm controller</text></g><g transform="translate(732 62)"><rect width="246" height="102" rx="12" fill="#07141c" stroke="#24586e"/><circle cx="217" cy="27" r="5" fill="#60f0bc" class="led"/><text x="20" y="40" font-size="24" fill="#f5fbff" class="t" text-anchor="start">compute01</text><text x="20" y="76" font-size="18" fill="#afc4ce" class="" text-anchor="start">MPI worker</text></g><g transform="translate(732 185)"><rect width="246" height="102" rx="12" fill="#07141c" stroke="#24586e"/><circle cx="217" cy="27" r="5" fill="#60f0bc" class="led"/><text x="20" y="40" font-size="24" fill="#f5fbff" class="t" text-anchor="start">compute02</text><text x="20" y="76" font-size="18" fill="#afc4ce" class="" text-anchor="start">MPI worker</text></g><text x="273" y="261" font-size="19" fill="#60f0bc" class="" text-anchor="start">NFS shared storage</text><text x="273" y="287" font-size="17" fill="#afc4ce" class="" text-anchor="start">MUNGE authentication</text></svg>

@@ -58,8 +58,8 @@ def render(user, repos):
         best = max(best, run)
     peak = max(1, max(day['contributionCount'] for day in days))
     languages = Counter(r['primaryLanguage']['name'] for r in repos if r['primaryLanguage'])
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="500" viewBox="0 0 1080 500">',
-           '<rect width="1080" height="500" rx="20" fill="#03080b"/>']
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="612" viewBox="0 0 1080 612">',
+           '<rect width="1080" height="612" rx="20" fill="#03080b"/>']
 
     def label(x, y, value, size=18, color='#afc6d0'):
         svg.append(f'<text x="{x}" y="{y}" font-family="monospace" font-size="{size}" fill="{color}">{escape(str(value))}</text>')
@@ -90,6 +90,16 @@ def render(user, repos):
                        f'<path fill="{top}" d="M-15 -{h:.1f}l15-6 15 6-15 6Z"/></g>')
     label(35, 426, 'PRIMARY LANGUAGES  /  PUBLIC NON-FORK REPOSITORIES', 16, '#54efbb')
     label(35, 465, '    '.join(f'{name}  {count}' for name, count in languages.most_common(5)), 19, 'white')
+    by_day = Counter()
+    for day in days:
+        by_day[day['weekday']] += day['contributionCount']
+    scale = max(1, max(by_day.values()))
+    label(35, 518, 'CONTRIBUTIONS BY WEEKDAY', 16, '#54efbb')
+    for index, name in enumerate(['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']):
+        x = 35 + 146 * index
+        label(x, 555, f'{name} {by_day[index]}', 18, 'white')
+        svg.append(f'<rect x="{x}" y="570" width="120" height="8" rx="4" fill="#192c37"/>')
+        svg.append(f'<rect x="{x}" y="570" width="{120*by_day[index]/scale:.1f}" height="8" rx="4" fill="#54efbb"/>')
     return ''.join(svg) + '</svg>'
 
 
