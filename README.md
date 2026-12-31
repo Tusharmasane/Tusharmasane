@@ -1,10 +1,10 @@
 <img src="./compute-banner.svg" width="100%" alt="Tushar Masane — HPC, AI and Linux Systems. Pune, India." />
 
 <p align="center">
-<a href="https://tusharmasane.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-55eaff?style=for-the-badge" alt="Portfolio"/></a>
-<a href="#activity"><img src="https://img.shields.io/badge/Contributions-152a34?style=for-the-badge" alt="Contributions"/></a>
-<a href="https://www.linkedin.com/in/tushar-masane/"><img src="https://img.shields.io/badge/LinkedIn-1676aa?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="https://tusharmasane.github.io/Portfolio/#prompt"><img src="https://img.shields.io/badge/Terminal_CLI-60f0bc?style=for-the-badge" alt="Terminal CLI"/></a>
+<a href="https://tusharmasane.github.io/Portfolio/"><img src="./nav-portfolio.svg" width="23%" alt="Portfolio"/></a>
+<a href="https://github.com/Tusharmasane/Tusharmasane#activity"><img src="./nav-activity.svg" width="23%" alt="Contributions"/></a>
+<a href="https://www.linkedin.com/in/tushar-masane/"><img src="./nav-linkedin.svg" width="23%" alt="LinkedIn"/></a>
+<a href="https://tusharmasane.github.io/Portfolio/#prompt"><img src="./nav-terminal.svg" width="23%" alt="Terminal CLI"/></a>
 </p>
 
 ## `$ whoami`
@@ -115,7 +115,7 @@ The [heat diffusion solver](https://github.com/Tusharmasane/3D_Heat_Diffusion_So
 
 ## Activity
 
-<img src="https://komarev.com/ghpvc/?username=Tusharmasane&amp;label=Profile%20views&amp;color=0b6470&amp;style=flat-square" alt="Profile view counter"/>
+<img width="135" height="20" src="https://komarev.com/ghpvc/?username=Tusharmasane&amp;label=Profile%20views&amp;color=0b6470&amp;style=flat-square" alt="Profile view counter"/>
 
 <a href="https://github.com/Tusharmasane?tab=overview"><img src="./activity-3d.svg" width="100%" alt="GitHub contributions, commits, pull requests, longest streak, followers, stars, and primary languages"/></a>
 
