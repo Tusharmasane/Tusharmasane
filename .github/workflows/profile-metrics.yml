@@ -1,0 +1,30 @@
+name: Profile metrics
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-metrics.yml', 'profile_metrics.py']
+permissions:
+  contents: write
+concurrency: profile-metrics
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GitHub activity and render the dashboard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 profile_metrics.py
+      - name: Publish changed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- activity-3d.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh GitHub contribution calendar"
+          git push origin HEAD:main
