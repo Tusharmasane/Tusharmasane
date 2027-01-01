@@ -4,7 +4,6 @@
 <a href="https://tusharmasane.github.io/Portfolio/"><img src="./nav-portfolio.svg" width="23%" alt="Portfolio"/></a>
 <a href="https://github.com/Tusharmasane/Tusharmasane#activity"><img src="./nav-activity.svg" width="23%" alt="Contributions"/></a>
 <a href="https://www.linkedin.com/in/tushar-masane/"><img src="./nav-linkedin.svg" width="23%" alt="LinkedIn"/></a>
-<a href="https://tusharmasane.github.io/Portfolio/#prompt"><img src="./nav-terminal.svg" width="23%" alt="Terminal CLI"/></a>
 </p>
 
 ## `$ whoami`
