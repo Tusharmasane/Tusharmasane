@@ -123,4 +123,4 @@ The [heat diffusion solver](https://github.com/Tusharmasane/3D_Heat_Diffusion_So
 
 <img src="https://raw.githubusercontent.com/Tusharmasane/Tusharmasane/output/github-snake-dark.svg" width="100%" alt="Animated snake crossing my contribution graph" />
 
-
+<p align="center"><a href="https://tusharmasane.github.io/Portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/tushar-masane/">LinkedIn</a> · <a href="mailto:tushar.masane2001@gmail.com">Email</a></p>
